@@ -22,4 +22,5 @@ testo="Il passato prossimo dei verbi si ottiene con il presente di essere/avere 
 "<tr><td>Spendere:</td><td> [........;speso]</td><td>[tu;Hai speso] molti soldi</td></tr>"+
 "<tr><td>Vedere:</td><td> [........;visto]</td><td>[io;Ho visto] un bel film</td></tr>"+
 "<tr><td>Vincere:</td><td> [........;vinto]</td><td>[voi;Avete vinto] una partita a carte</td></tr></table>";
+radio();
 elabora(titolo,alternative,testo);
